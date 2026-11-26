@@ -1,0 +1,6 @@
+{
+  "name": "AQA Physics Virtual Lab",
+  "description": "Interactive virtual physics laboratory covering all 10 AQA GCSE Physics (8463) required practicals with live apparatus, data logging, graphing, and lab reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
